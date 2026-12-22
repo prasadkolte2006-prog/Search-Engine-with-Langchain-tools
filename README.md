@@ -82,6 +82,7 @@ jupyter notebook tools_agent.ipynb
 ## License
 MIT License
 
-Author- Soham Nemade 
-Email-nemadesoham21@gmail.com
+Author- Prasad Kolte
+Email- prasadkolte2006@gmail.com
+
 
